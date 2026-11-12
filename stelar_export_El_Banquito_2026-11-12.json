@@ -1,0 +1,4780 @@
+{
+  "_stelarExport": true,
+  "_version": 5,
+  "exportedAt": "2026-11-12T10:09:57.637Z",
+  "exportedWith": "Stelar Discord",
+  "server": {
+    "id": "1405292960249024515",
+    "name": "El Banquito",
+    "description": "gay el que lo lea",
+    "ownerId": "711333489445961889",
+    "memberCount": 75,
+    "icon": "https://cdn.discordapp.com/icons/1405292960249024515/25ce1cac205863c5be001d6a480e6328.png?size=512",
+    "boostLevel": 1,
+    "boostCount": 7,
+    "vanityURLCode": null,
+    "features": [
+      "VIDEO_QUALITY_720_60FPS",
+      "INVITE_SPLASH",
+      "AUDIO_BITRATE_128_KBPS",
+      "GUILD_ONBOARDING_EVER_ENABLED",
+      "ANIMATED_ICON",
+      "GUILD_TAGS",
+      "GUILD_TAGS_BADGE_PACK_CREEPY_CRAWLIES",
+      "VIDEO_BITRATE_ENHANCED",
+      "NEWS",
+      "STAGE_CHANNEL_VIEWERS_50",
+      "AUTO_MODERATION",
+      "SOUNDBOARD",
+      "GUILD_ONBOARDING_HAS_PROMPTS",
+      "GUILD_ONBOARDING",
+      "TIERLESS_BOOSTING",
+      "COMMUNITY"
+    ]
+  },
+  "roles": [
+    {
+      "id": "1408278505992622143",
+      "name": "☪ · 𝒪𝓌𝓃𝑒𝓇",
+      "color": "#b30205",
+      "colorInt": 11731461,
+      "position": 131,
+      "permissions": "4360663115759615",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": "https://cdn.discordapp.com/role-icons/1408278505992622143/668bd1930c417bf0aa463de3441cb68f.png?size=128",
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1446756706095730728",
+      "name": "✰ · Co-𝒪𝓌𝓃𝑒𝓇",
+      "color": "#3600e9",
+      "colorInt": 3539177,
+      "position": 130,
+      "permissions": "8",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": "https://cdn.discordapp.com/role-icons/1446756706095730728/f71f91976798d76799c42fcf70e071d0.png?size=128",
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405292960249024520",
+      "name": "⚡︎  ·  𝒂𝒅𝒎𝒊𝒏",
+      "color": "#1b00e0",
+      "colorInt": 1769696,
+      "position": 129,
+      "permissions": "2108584128672753",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": "https://cdn.discordapp.com/role-icons/1405292960249024520/01f5184fce9011cf5a63b0c9626cc310.png?size=128",
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405292960249024519",
+      "name": "*. * · 𝘮𝘰𝘥",
+      "color": "#6400ff",
+      "colorInt": 6553855,
+      "position": 128,
+      "permissions": "3135826539196929",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": "https://cdn.discordapp.com/role-icons/1405292960249024519/fe02ef68d0a1ff23ec5dd8d5ed4f4cef.png?size=128",
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1565882013540417756",
+      "name": "Equipo 𝑹𝒐𝒋𝒐",
+      "color": "#f50000",
+      "colorInt": 16056320,
+      "position": 127,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1565882140174983248",
+      "name": "Equipo 𝑨𝒛𝒖𝒍",
+      "color": "#0200ff",
+      "colorInt": 131327,
+      "position": 126,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1565882144838914058",
+      "name": "Equipo 𝑴𝒐𝒓𝒂𝒅𝒐",
+      "color": "#6b04f9",
+      "colorInt": 7013625,
+      "position": 125,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1481205613147979776",
+      "name": "✯ · Campeon de Torneo  🏆",
+      "color": "#ffee00",
+      "colorInt": 16772608,
+      "position": 124,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": "🥇"
+    },
+    {
+      "id": "1405314141643870308",
+      "name": "*. * · 𝒃𝒐𝒕𝒔",
+      "color": "#3498db",
+      "colorInt": 3447003,
+      "position": 122,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1483352805719801958",
+      "name": "𝓼𝓽𝓪𝓻𝓼",
+      "color": "#a9c9ff",
+      "colorInt": 11127295,
+      "position": 121,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": "✨"
+    },
+    {
+      "id": "1483350531307995266",
+      "name": "𝓗𝓔𝓛𝓛𝓞 𝓚𝓘𝓣𝓣𝓨",
+      "color": "#6d00ac",
+      "colorInt": 7143596,
+      "position": 120,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": "https://cdn.discordapp.com/role-icons/1483350531307995266/7b074fcf25cc3f1f71b90ba1435af1f3.png?size=128",
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1483351637278855248",
+      "name": "𝒞𝐻𝐼𝐿𝐿 𝒢𝒰𝒴",
+      "color": "#76d198",
+      "colorInt": 7786904,
+      "position": 119,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": "☁️"
+    },
+    {
+      "id": "1443467568089272393",
+      "name": "Mejor amigo de shadow",
+      "color": "#ff802b",
+      "colorInt": 16744491,
+      "position": 118,
+      "permissions": "12582912",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1454699081090863208",
+      "name": "Mejor amiga de Shadow",
+      "color": "#00027c",
+      "colorInt": 636,
+      "position": 117,
+      "permissions": "1",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1484364905732771871",
+      "name": "La perrita de shadow",
+      "color": "#ff91e2",
+      "colorInt": 16749026,
+      "position": 116,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1461909331543982274",
+      "name": "CHAKALITO DE CHADOW GRR",
+      "color": "#aa3b3b",
+      "colorInt": 11156283,
+      "position": 115,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1477438156658966639",
+      "name": "🥟",
+      "color": "#00089e",
+      "colorInt": 2206,
+      "position": 114,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1457624123491749950",
+      "name": "☾☀︎ Hijo de shadow",
+      "color": "#0f1cd5",
+      "colorInt": 990421,
+      "position": 113,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1478310317762023495",
+      "name": "Propiedad de shadow⛓⛓⛓",
+      "color": "#ad1457",
+      "colorInt": 11342935,
+      "position": 112,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1452754067012194345",
+      "name": "Novia del jefe de la empresa💕💕💕",
+      "color": "#ad1457",
+      "colorInt": 11342935,
+      "position": 111,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1420180003718434898",
+      "name": "Hijos de Shadow",
+      "color": "#ec9fb9",
+      "colorInt": 15507385,
+      "position": 110,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1424287131505004584",
+      "name": "Rompe corazones",
+      "color": "#ff7d7d",
+      "colorInt": 16743805,
+      "position": 109,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405392513598099580",
+      "name": "MUJERIEGO",
+      "color": "#af0056",
+      "colorInt": 11468886,
+      "position": 108,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434618482598744265",
+      "name": "Gay 💋​",
+      "color": "#fd4d4d",
+      "colorInt": 16600397,
+      "position": 107,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1444943367040532502",
+      "name": "Cumplañera/o DEL DIAAAAAAAA",
+      "color": "#facfcf",
+      "colorInt": 16437199,
+      "position": 106,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1406688386957185214",
+      "name": "*. * ·𝑨𝒎𝒊𝒈𝒖𝒊𝒌𝒍𝒚𝒔",
+      "color": "#9b59b6",
+      "colorInt": 10181046,
+      "position": 105,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1446003686974165033",
+      "name": "azulito ano",
+      "color": "#365eff",
+      "colorInt": 3563263,
+      "position": 104,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295425426292819",
+      "name": "*. * ·Amarillo",
+      "color": "#ffd100",
+      "colorInt": 16765184,
+      "position": 103,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295426034471042",
+      "name": "*. * ·Rosa",
+      "color": "#c314bb",
+      "colorInt": 12784827,
+      "position": 102,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295395382366380",
+      "name": "*. * ·Blanco",
+      "color": "#ffffff",
+      "colorInt": 16777215,
+      "position": 101,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295427409940541",
+      "name": "*. * ·Negro",
+      "color": "#030000",
+      "colorInt": 196608,
+      "position": 100,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295426642514013",
+      "name": "*. * ·Morado",
+      "color": "#c500ff",
+      "colorInt": 12910847,
+      "position": 99,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295428479483924",
+      "name": "*. * ·Verde",
+      "color": "#64ff00",
+      "colorInt": 6618880,
+      "position": 98,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295403871764521",
+      "name": "*. * ·Cyan",
+      "color": "#00ffea",
+      "colorInt": 65514,
+      "position": 97,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295362792493147",
+      "name": "*. * ·Naranja",
+      "color": "#ff6100",
+      "colorInt": 16736512,
+      "position": 96,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405295275827920996",
+      "name": "*. * ·Rojo",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 95,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405292960249024521",
+      "name": "*. * · 𝘮𝘦𝘮𝘣𝘦𝘳",
+      "color": "#c9a6ff",
+      "colorInt": 13215487,
+      "position": 94,
+      "permissions": "109953414078016",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405299382299000883",
+      "name": "*. * · Putita",
+      "color": "#dfafff",
+      "colorInt": 14659583,
+      "position": 93,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405314392119054418",
+      "name": "Jockie Music",
+      "color": null,
+      "colorInt": 0,
+      "position": 92,
+      "permissions": "8",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405474800335458344",
+      "name": "Server Booster",
+      "color": "#f47fff",
+      "colorInt": 16023551,
+      "position": 91,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1407972466080612433",
+      "name": "Tremendo ganador",
+      "color": "#f1c40f",
+      "colorInt": 15844367,
+      "position": 90,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1407988287465062411",
+      "name": "Psicologo",
+      "color": "#fffafa",
+      "colorInt": 16775930,
+      "position": 89,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1409115233103908948",
+      "name": "Zorrita del server",
+      "color": "#e67e22",
+      "colorInt": 15105570,
+      "position": 88,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1411201307124957246",
+      "name": "Mi Niño Hermoso  ☀︎",
+      "color": "#c27c0e",
+      "colorInt": 12745742,
+      "position": 87,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1420092759406018590",
+      "name": "Migajero  ✧",
+      "color": "#00aaff",
+      "colorInt": 43775,
+      "position": 86,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1423931656309309520",
+      "name": "Mujer de Ine",
+      "color": "#adcfe0",
+      "colorInt": 11390944,
+      "position": 85,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1424084007771177174",
+      "name": "Migajera",
+      "color": "#f1c40f",
+      "colorInt": 15844367,
+      "position": 84,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1426265278446174218",
+      "name": "Machista",
+      "color": "#992d22",
+      "colorInt": 10038562,
+      "position": 83,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1460093681045475462",
+      "name": "SECTA DE MUJERES👹🥟",
+      "color": "#ff0004",
+      "colorInt": 16711684,
+      "position": 82,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1435097699039973477",
+      "name": "The best detective",
+      "color": "#fc0000",
+      "colorInt": 16515072,
+      "position": 81,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1435097535029969017",
+      "name": "Kira",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 80,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493133832789168238",
+      "name": "Chupamedia",
+      "color": "#ff0004",
+      "colorInt": 16711684,
+      "position": 79,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1433317332641644564",
+      "name": "Gordofobia extrema",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 78,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587120484290631",
+      "name": "Xenofobico",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 77,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587180919881768",
+      "name": "Maltratador",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 76,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587212289212562",
+      "name": "Violador",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 75,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1444748088626385059",
+      "name": "Abusador/a",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 74,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587244060938260",
+      "name": "inactiv@",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 73,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587280270360597",
+      "name": "Homosexual",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 72,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587369240068127",
+      "name": "Racista",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 71,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1432587529122480180",
+      "name": "Furro",
+      "color": "#ec8eec",
+      "colorInt": 15503084,
+      "position": 70,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434617718358802552",
+      "name": "Necesita pito",
+      "color": "#d04875",
+      "colorInt": 13650037,
+      "position": 69,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434617781864894645",
+      "name": "LE ENCANTA Q LE PEGUEN",
+      "color": "#d100dd",
+      "colorInt": 13697245,
+      "position": 68,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434983565682151605",
+      "name": "🇦🇷",
+      "color": "#3498db",
+      "colorInt": 3447003,
+      "position": 67,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434983691037179934",
+      "name": "🇨🇴",
+      "color": "#f1c40f",
+      "colorInt": 15844367,
+      "position": 66,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434983821681492109",
+      "name": "🇲🇽",
+      "color": "#1f8b4c",
+      "colorInt": 2067276,
+      "position": 65,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434983948135432282",
+      "name": "🇵🇪",
+      "color": "#980303",
+      "colorInt": 9962243,
+      "position": 64,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434984113995124747",
+      "name": "🇪🇨",
+      "color": "#e67e22",
+      "colorInt": 15105570,
+      "position": 63,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434984234837086269",
+      "name": "🇨🇱",
+      "color": "#206694",
+      "colorInt": 2123412,
+      "position": 62,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434984641290440825",
+      "name": "🇺🇸",
+      "color": "#0341d6",
+      "colorInt": 213462,
+      "position": 61,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434985194670133359",
+      "name": "🇵🇷",
+      "color": "#c10000",
+      "colorInt": 12648448,
+      "position": 60,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434985300798734628",
+      "name": "🇪🇦",
+      "color": "#e67e22",
+      "colorInt": 15105570,
+      "position": 59,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434987280971595907",
+      "name": "🇻🇪",
+      "color": "#f1c40f",
+      "colorInt": 15844367,
+      "position": 58,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1434989320334479471",
+      "name": "🇬🇹",
+      "color": "#3498db",
+      "colorInt": 3447003,
+      "position": 57,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1439681983889408202",
+      "name": "🇺🇾",
+      "color": "#002dc1",
+      "colorInt": 11713,
+      "position": 56,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1439682308008579152",
+      "name": "🇵🇾",
+      "color": "#eb0505",
+      "colorInt": 15402245,
+      "position": 55,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1467775794343317670",
+      "name": "🇨🇷",
+      "color": "#ad1457",
+      "colorInt": 11342935,
+      "position": 54,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1483654197894320169",
+      "name": "🇧🇷",
+      "color": "#1f8b4c",
+      "colorInt": 2067276,
+      "position": 53,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1454522471641256078",
+      "name": "🇨🇷",
+      "color": "#010b52",
+      "colorInt": 68434,
+      "position": 52,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1435101788138110996",
+      "name": "She",
+      "color": "#e91e63",
+      "colorInt": 15277667,
+      "position": 51,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1435102101247365201",
+      "name": "He",
+      "color": "#3498db",
+      "colorInt": 3447003,
+      "position": 50,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1435102780405846106",
+      "name": "None",
+      "color": "#2ecc71",
+      "colorInt": 3066993,
+      "position": 49,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1436182878961795183",
+      "name": "𝐎𝐆",
+      "color": "#fcff9d",
+      "colorInt": 16580509,
+      "position": 48,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1437172686781415575",
+      "name": "Otaku",
+      "color": "#b44e4e",
+      "colorInt": 11816526,
+      "position": 47,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1437173097110179901",
+      "name": "Adicta VBL",
+      "color": "#64c2a9",
+      "colorInt": 6603433,
+      "position": 46,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1439675519196070141",
+      "name": "Como estan muchachos",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 45,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1441130618623885492",
+      "name": "Femboy Gótico",
+      "color": "#f360d0",
+      "colorInt": 15950032,
+      "position": 44,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1441997196554928138",
+      "name": "Shugars",
+      "color": "#eeb2de",
+      "colorInt": 15643358,
+      "position": 43,
+      "permissions": "0",
+      "hoist": true,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1454528974423326814",
+      "name": "TTS Bot",
+      "color": null,
+      "colorInt": 0,
+      "position": 42,
+      "permissions": "274914987072",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1455054847387762843",
+      "name": "ServerStats",
+      "color": null,
+      "colorInt": 0,
+      "position": 40,
+      "permissions": "1166352",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1460721166632091907",
+      "name": "EMO SAD",
+      "color": null,
+      "colorInt": 0,
+      "position": 39,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1460827018949296270",
+      "name": "Hermana de Shadow",
+      "color": "#f9ddff",
+      "colorInt": 16375295,
+      "position": 38,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1461574771572478046",
+      "name": "Quien ama mas a shadow",
+      "color": "#b333c4",
+      "colorInt": 11744196,
+      "position": 37,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1461871054954954823",
+      "name": "Koya",
+      "color": null,
+      "colorInt": 0,
+      "position": 36,
+      "permissions": "3124257994829047",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1462693405590294604",
+      "name": "Hermana pequeña de shadow",
+      "color": "#ffe1a9",
+      "colorInt": 16769449,
+      "position": 35,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1464764179507445901",
+      "name": "Anti-Spam",
+      "color": null,
+      "colorInt": 0,
+      "position": 34,
+      "permissions": "8",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1464764896209277115",
+      "name": "YAGPDB.xyz",
+      "color": null,
+      "colorInt": 0,
+      "position": 33,
+      "permissions": "1516122532343",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1467030915778740338",
+      "name": "Musical Tune",
+      "color": null,
+      "colorInt": 0,
+      "position": 32,
+      "permissions": "4327861441",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1467031038940283141",
+      "name": "Betty",
+      "color": null,
+      "colorInt": 0,
+      "position": 31,
+      "permissions": "417164815640",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1469942723644621038",
+      "name": "Lofi Radio",
+      "color": null,
+      "colorInt": 0,
+      "position": 30,
+      "permissions": "66407488",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1483336383304175669",
+      "name": "UnbelievaBoat",
+      "color": null,
+      "colorInt": 0,
+      "position": 27,
+      "permissions": "829811966",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1484693813938225172",
+      "name": "Rol personalizado",
+      "color": "#f1c40f",
+      "colorInt": 15844367,
+      "position": 26,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1486212751377432647",
+      "name": "AMO A SHADOW",
+      "color": "#ff08e6",
+      "colorInt": 16713958,
+      "position": 25,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1486212805333094420",
+      "name": "MI PAPI ES SHADOW",
+      "color": "#fc69fc",
+      "colorInt": 16542204,
+      "position": 24,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493012405066797248",
+      "name": "Zira",
+      "color": null,
+      "colorInt": 0,
+      "position": 23,
+      "permissions": "268790856",
+      "hoist": false,
+      "mentionable": false,
+      "managed": true,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134385531060283",
+      "name": "Duelos",
+      "color": "#ff0000",
+      "colorInt": 16711680,
+      "position": 22,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134386621710396",
+      "name": "Valorant",
+      "color": "#afaca9",
+      "colorInt": 11513001,
+      "position": 21,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134391923179601",
+      "name": "Minecraft",
+      "color": "#14573f",
+      "colorInt": 1333055,
+      "position": 20,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134392510644286",
+      "name": "Roblox",
+      "color": "#8799ae",
+      "colorInt": 8886702,
+      "position": 19,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134393622003752",
+      "name": "Rocket League",
+      "color": "#9c92af",
+      "colorInt": 10261167,
+      "position": 18,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134394330841258",
+      "name": "Cs",
+      "color": "#3d98ff",
+      "colorInt": 4036863,
+      "position": 17,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134395501056062",
+      "name": "Fortnite",
+      "color": "#00ffff",
+      "colorInt": 65535,
+      "position": 16,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1493134396386181173",
+      "name": "Among us",
+      "color": "#5c0a0a",
+      "colorInt": 6031882,
+      "position": 15,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": true,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547644951783940277",
+      "name": "Menos de 13",
+      "color": null,
+      "colorInt": 0,
+      "position": 14,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547645151260975236",
+      "name": "13-15 𝐀ñ𝐨𝐬",
+      "color": null,
+      "colorInt": 0,
+      "position": 13,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547645627066884096",
+      "name": "16-17 𝐀ñ𝐨𝐬",
+      "color": null,
+      "colorInt": 0,
+      "position": 12,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547645820449460316",
+      "name": "18-20 𝐀ñ𝐨𝐬",
+      "color": null,
+      "colorInt": 0,
+      "position": 11,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547645915932655728",
+      "name": "21 𝐀ñ𝐨𝐬 o mas",
+      "color": null,
+      "colorInt": 0,
+      "position": 10,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547657081811771412",
+      "name": "Amiguero/a",
+      "color": null,
+      "colorInt": 0,
+      "position": 9,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547657163567267892",
+      "name": "Activo",
+      "color": "#02ff00",
+      "colorInt": 196352,
+      "position": 8,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1547657270656114770",
+      "name": "Mini creador de contenido",
+      "color": "#f00c0c",
+      "colorInt": 15731724,
+      "position": 7,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1551479779159576576",
+      "name": "𝕻𝖗𝖔𝖕𝖎𝖊𝖉𝖆𝖉 𝖉𝖊 𝖎𝖓𝖊.",
+      "color": "#ffd880",
+      "colorInt": 16767104,
+      "position": 5,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1552792048434683934",
+      "name": "Gordo",
+      "color": "#4c1818",
+      "colorInt": 4986904,
+      "position": 4,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1552869956457341000",
+      "name": "𝑯𝒐𝒎𝒃𝒓𝒆 𝒅𝒆 𝒈𝒂𝒍𝒂",
+      "color": "#eb15dc",
+      "colorInt": 15406556,
+      "position": 2,
+      "permissions": "0",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    },
+    {
+      "id": "1405292960249024515",
+      "name": "@everyone",
+      "color": null,
+      "colorInt": 0,
+      "position": 0,
+      "permissions": "2222085186637376",
+      "hoist": false,
+      "mentionable": false,
+      "managed": false,
+      "icon": null,
+      "unicodeEmoji": null
+    }
+  ],
+  "categories": [
+    {
+      "id": "1455055581361737759",
+      "name": "📊 SERVER STATS 📊",
+      "position": 0,
+      "permissionOverwrites": [
+        {
+          "id": "458276816071950337",
+          "type": 1,
+          "allow": "1068048",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "1024",
+          "deny": "1050624"
+        }
+      ]
+    },
+    {
+      "id": "1405292961423560904",
+      "name": "╰┈➤ importante",
+      "position": 1,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1560469506621702204",
+      "name": "Verificación ✅",
+      "position": 2,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961423560910",
+      "name": "╰┈➤General",
+      "position": 3,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961557774358",
+      "name": "╰┈➤Entretenimiento",
+      "position": 4,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961557774364",
+      "name": "╰┈➤Voice",
+      "position": 5,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1483338612882800801",
+      "name": "Economia 💸",
+      "position": 6,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961700253842",
+      "name": "___hidden___",
+      "position": 7,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1493414223655604377",
+      "name": "___hidden___",
+      "position": 8,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1507905341231333538",
+      "name": "___hidden___",
+      "position": 9,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    }
+  ],
+  "channels": [
+    {
+      "id": "1406795048133333065",
+      "name": "⤹┊𝒓𝒆𝒄𝒖𝒆𝒓𝒅𝒊𝒕𝒐𝒔-𝒆𝒍-𝒃𝒂𝒏𝒒𝒖𝒊𝒕𝒐",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 0,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1569563870903795801",
+      "name": "server-hub",
+      "type": "unknown_20",
+      "typeId": 20,
+      "parentId": null,
+      "parentName": null,
+      "position": 0,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1455055585740591185",
+      "name": "All Members: 75",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1455055581361737759",
+      "parentName": "📊 SERVER STATS 📊",
+      "position": 0,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "458276816071950337",
+          "type": 1,
+          "allow": "1068048",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "1024",
+          "deny": "1050624"
+        }
+      ]
+    },
+    {
+      "id": "1405538751786127471",
+      "name": "⤹┊𝘢𝘯𝘶𝘯𝘤𝘪𝘰𝘴",
+      "type": "announcement",
+      "typeId": 5,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 1,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1455055589599215762",
+      "name": "Members: 64",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1455055581361737759",
+      "parentName": "📊 SERVER STATS 📊",
+      "position": 1,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "458276816071950337",
+          "type": 1,
+          "allow": "1068048",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "1024",
+          "deny": "1050624"
+        }
+      ]
+    },
+    {
+      "id": "1455055593134882939",
+      "name": "Bots: 11",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1455055581361737759",
+      "parentName": "📊 SERVER STATS 📊",
+      "position": 2,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "458276816071950337",
+          "type": 1,
+          "allow": "1068048",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "1024",
+          "deny": "1050624"
+        }
+      ]
+    },
+    {
+      "id": "1405292961423560905",
+      "name": "⤹┊𝘸𝘦𝘭𝘤𝘰𝘮𝘦",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 2,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "276060004262477825",
+          "type": 1,
+          "allow": "8515703330569297",
+          "deny": "0"
+        },
+        {
+          "id": "1461871054954954823",
+          "type": 0,
+          "allow": "8515703330569297",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1405315407925088286",
+      "name": "🪻┊𝘷𝘰𝘪𝘤𝘦-1",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 3,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 96000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1493012753252880477",
+      "name": "⤹┊auto-roles",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 3,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1405292961423560906",
+      "name": "⤹┊𝘳𝘶𝘭𝘦𝘴",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 4,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        },
+        {
+          "id": "1405292960249024520",
+          "type": 0,
+          "allow": "2048",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1405315438484652194",
+      "name": "🪻┊𝘷𝘰𝘪𝘤𝘦-2",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 4,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1405315460056088667",
+      "name": "🪻┊𝘷𝘰𝘪𝘤𝘦-3",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 5,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64250,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1405292961423560909",
+      "name": "⤹┊𝘨𝘰𝘰𝘥𝘣𝘺𝘦",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560904",
+      "parentName": "╰┈➤ importante",
+      "position": 5,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1461871054954954823",
+          "type": 0,
+          "allow": "8515703330569297",
+          "deny": "0"
+        },
+        {
+          "id": "276060004262477825",
+          "type": 1,
+          "allow": "8515703330569297",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1407835044617125918",
+      "name": "🪻┊𝘷𝘰𝘪𝘤𝘦- 4",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 6,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 96000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1560469729330597928",
+      "name": "mandar-verificación✨",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1560469506621702204",
+      "parentName": "Verificación ✅",
+      "position": 6,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961423560911",
+      "name": "💙┊𝘤𝘩𝘢𝘵",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 7,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1452496840141574306",
+      "name": "💤┊ Afk",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 7,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1406794812367310878",
+      "name": "👥┊Charlar privada",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 8,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1405292961423560912",
+      "name": "💙┊gallery",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 8,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961557774356",
+      "name": "🤍┊clips",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 9,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1518094756415148152",
+      "name": "___hidden___",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961557774364",
+      "parentName": "╰┈➤Voice",
+      "position": 9,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1410121109684097144",
+      "name": "___hidden___",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 10,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1416193560520298657",
+      "name": "☀️┊sugerencias",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 10,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024519",
+          "type": 0,
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "id": "1408278505992622143",
+          "type": 0,
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1420570209294483536",
+      "name": "___hidden___",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 11,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1445579619737669705",
+      "name": "💙┊spam",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 12,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1405292961700253846",
+      "name": "___hidden___",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 12,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1470163649657049362",
+      "name": "🍰┊sus-cumplaños",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 13,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1493414915438805104",
+      "name": "___hidden___",
+      "type": "voice",
+      "typeId": 2,
+      "parentId": "1493414223655604377",
+      "parentName": "___hidden___",
+      "position": 13,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1564326286048895146",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 14,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1565884645139288184",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 15,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1565885736144736276",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 16,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1565885833876348990",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 17,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1405292961557774359",
+      "name": "❀┊𝘓𝘢-𝘷𝘪𝘥𝘢-𝘦𝘴-𝘶𝘯𝘢",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961557774358",
+      "parentName": "╰┈➤Entretenimiento",
+      "position": 18,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1553177352635416608",
+      "name": "✨┊-𝘈𝘤𝘵𝘪𝘷𝘪𝘥𝘢𝘥𝘦𝘴",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961557774358",
+      "parentName": "╰┈➤Entretenimiento",
+      "position": 19,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1483358279601225739",
+      "name": "comandos",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1483338612882800801",
+      "parentName": "Economia 💸",
+      "position": 20,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "2048"
+        }
+      ]
+    },
+    {
+      "id": "1483338311840960553",
+      "name": "💸trabajo",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1483338612882800801",
+      "parentName": "Economia 💸",
+      "position": 21,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405314141643870308",
+          "type": 0,
+          "allow": "1024",
+          "deny": "0"
+        },
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "0"
+        }
+      ]
+    },
+    {
+      "id": "1483338896891838618",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1483338612882800801",
+      "parentName": "Economia 💸",
+      "position": 22,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1483343392724488243",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1483338612882800801",
+      "parentName": "Economia 💸",
+      "position": 23,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1483365731923136543",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1483338612882800801",
+      "parentName": "Economia 💸",
+      "position": 24,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1405292961700253843",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 25,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1469174650452836425",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 26,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1405292961700253844",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 27,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1405292961700253845",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961700253842",
+      "parentName": "___hidden___",
+      "position": 28,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1507905616390389812",
+      "name": "___hidden___",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1507905341231333538",
+      "parentName": "___hidden___",
+      "position": 29,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": [
+        {
+          "id": "1405292960249024515",
+          "type": 0,
+          "allow": "0",
+          "deny": "1024"
+        }
+      ]
+    },
+    {
+      "id": "1570206805848625204",
+      "name": "୨📱୧-𝘙𝘦𝘥𝘦𝘴-𝘚𝘰𝘤𝘪𝘢𝘭𝘦𝘴",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961557774358",
+      "parentName": "╰┈➤Entretenimiento",
+      "position": 30,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    },
+    {
+      "id": "1570218809220927610",
+      "name": "🎷-𝘔𝘶́𝘴𝘪𝘤𝘢",
+      "type": "text",
+      "typeId": 0,
+      "parentId": "1405292961423560910",
+      "parentName": "╰┈➤General",
+      "position": 33,
+      "topic": "",
+      "nsfw": false,
+      "bitrate": 64000,
+      "userLimit": 0,
+      "rateLimitPerUser": 0,
+      "permissionOverwrites": []
+    }
+  ],
+  "emojis": [
+    {
+      "id": "1405309207334355076",
+      "name": "_dance_",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309207334355076.gif?size=128"
+    },
+    {
+      "id": "1405309214284451840",
+      "name": "animated",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309214284451840.gif?size=128"
+    },
+    {
+      "id": "1405309216465490111",
+      "name": "Anime",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309216465490111.gif?size=128"
+    },
+    {
+      "id": "1405309226871689356",
+      "name": "aquakonosuba",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309226871689356.gif?size=128"
+    },
+    {
+      "id": "1405309232647110767",
+      "name": "awana",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309232647110767.gif?size=128"
+    },
+    {
+      "id": "1405309244731031673",
+      "name": "boop",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309244731031673.gif?size=128"
+    },
+    {
+      "id": "1405309247096361100",
+      "name": "breathing",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309247096361100.gif?size=128"
+    },
+    {
+      "id": "1405309259721216180",
+      "name": "Burn",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309259721216180.gif?size=128"
+    },
+    {
+      "id": "1405309261600526357",
+      "name": "cat",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309261600526357.gif?size=128"
+    },
+    {
+      "id": "1405309264691724298",
+      "name": "cat",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1405309264691724298.png?size=128"
+    },
+    {
+      "id": "1405309278474080366",
+      "name": "Doggodance",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309278474080366.gif?size=128"
+    },
+    {
+      "id": "1405309280839536650",
+      "name": "dogno",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309280839536650.gif?size=128"
+    },
+    {
+      "id": "1405309284824256553",
+      "name": "emoji_anime",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309284824256553.gif?size=128"
+    },
+    {
+      "id": "1405309289391984803",
+      "name": "fboy",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1405309289391984803.png?size=128"
+    },
+    {
+      "id": "1405309292839702568",
+      "name": "GatoXD",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309292839702568.gif?size=128"
+    },
+    {
+      "id": "1405309303119679530",
+      "name": "kirby",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309303119679530.gif?size=128"
+    },
+    {
+      "id": "1405309329002860576",
+      "name": "pugdance",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405309329002860576.gif?size=128"
+    },
+    {
+      "id": "1405309336384966676",
+      "name": "sadcat",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1405309336384966676.png?size=128"
+    },
+    {
+      "id": "1405313154958884995",
+      "name": "sexyface",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1405313154958884995.png?size=128"
+    },
+    {
+      "id": "1405313979361792152",
+      "name": "shy",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405313979361792152.gif?size=128"
+    },
+    {
+      "id": "1405313982281023539",
+      "name": "sla",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405313982281023539.gif?size=128"
+    },
+    {
+      "id": "1405313988039938158",
+      "name": "temptong",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1405313988039938158.png?size=128"
+    },
+    {
+      "id": "1405313997821055036",
+      "name": "tttt",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405313997821055036.gif?size=128"
+    },
+    {
+      "id": "1405314005903605980",
+      "name": "yy",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405314005903605980.gif?size=128"
+    },
+    {
+      "id": "1405314007535063171",
+      "name": "zelda",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1405314007535063171.gif?size=128"
+    },
+    {
+      "id": "1412435958917238845",
+      "name": "Galaxy",
+      "animated": true,
+      "url": "https://cdn.discordapp.com/emojis/1412435958917238845.gif?size=128"
+    },
+    {
+      "id": "1426403848498712689",
+      "name": "Tengomiedo",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1426403848498712689.png?size=128"
+    },
+    {
+      "id": "1426403879016464487",
+      "name": "Shhh",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1426403879016464487.png?size=128"
+    },
+    {
+      "id": "1434642080725995531",
+      "name": "Maricon",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1434642080725995531.png?size=128"
+    },
+    {
+      "id": "1435001021188542558",
+      "name": "ajaa",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435001021188542558.png?size=128"
+    },
+    {
+      "id": "1435001424625930270",
+      "name": "sospechoso",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435001424625930270.png?size=128"
+    },
+    {
+      "id": "1435001577705574571",
+      "name": "lechita",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435001577705574571.png?size=128"
+    },
+    {
+      "id": "1435001872774725653",
+      "name": "noooo",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435001872774725653.png?size=128"
+    },
+    {
+      "id": "1435002053805211718",
+      "name": "tefallano",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435002053805211718.png?size=128"
+    },
+    {
+      "id": "1435002152136478750",
+      "name": "sad",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435002152136478750.png?size=128"
+    },
+    {
+      "id": "1435002219899388025",
+      "name": "trauma",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435002219899388025.png?size=128"
+    },
+    {
+      "id": "1435002364393160928",
+      "name": "llorando",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435002364393160928.png?size=128"
+    },
+    {
+      "id": "1435002995203899492",
+      "name": "michi",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435002995203899492.png?size=128"
+    },
+    {
+      "id": "1435003035272351796",
+      "name": "__",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003035272351796.png?size=128"
+    },
+    {
+      "id": "1435003064149872801",
+      "name": "pensando",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003064149872801.png?size=128"
+    },
+    {
+      "id": "1435003091287281845",
+      "name": "wiwii",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003091287281845.png?size=128"
+    },
+    {
+      "id": "1435003118759841923",
+      "name": "shadowtriste",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003118759841923.png?size=128"
+    },
+    {
+      "id": "1435003395969646825",
+      "name": "suicidio",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003395969646825.png?size=128"
+    },
+    {
+      "id": "1435003418132611142",
+      "name": "juzgon",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003418132611142.png?size=128"
+    },
+    {
+      "id": "1435003479872766183",
+      "name": "noopapis",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003479872766183.png?size=128"
+    },
+    {
+      "id": "1435003503826309171",
+      "name": "fuerzaleona",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003503826309171.png?size=128"
+    },
+    {
+      "id": "1435003602040262719",
+      "name": "nopelien",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003602040262719.png?size=128"
+    },
+    {
+      "id": "1435003638777909389",
+      "name": "besodegays",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003638777909389.png?size=128"
+    },
+    {
+      "id": "1435003741181972531",
+      "name": "wazaaa",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435003741181972531.png?size=128"
+    },
+    {
+      "id": "1435004018299506708",
+      "name": "__",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004018299506708.png?size=128"
+    },
+    {
+      "id": "1435004038419841054",
+      "name": "Juaaaaa",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004038419841054.png?size=128"
+    },
+    {
+      "id": "1435004062780096693",
+      "name": "wtf",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004062780096693.png?size=128"
+    },
+    {
+      "id": "1435004087560179723",
+      "name": "delicioso",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004087560179723.png?size=128"
+    },
+    {
+      "id": "1435004109802569778",
+      "name": "quegays",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004109802569778.png?size=128"
+    },
+    {
+      "id": "1435004413189160990",
+      "name": "aaaaaa",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435004413189160990.png?size=128"
+    },
+    {
+      "id": "1435005052996685965",
+      "name": "muerto",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005052996685965.png?size=128"
+    },
+    {
+      "id": "1435005078707765380",
+      "name": "ewww",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005078707765380.png?size=128"
+    },
+    {
+      "id": "1435005116737523904",
+      "name": "wacala",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005116737523904.png?size=128"
+    },
+    {
+      "id": "1435005139881693274",
+      "name": "eee",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005139881693274.png?size=128"
+    },
+    {
+      "id": "1435005182927704236",
+      "name": "sorprendida",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005182927704236.png?size=128"
+    },
+    {
+      "id": "1435005207342874805",
+      "name": "tonto",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005207342874805.png?size=128"
+    },
+    {
+      "id": "1435005361588277318",
+      "name": "problematuyopapi",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005361588277318.png?size=128"
+    },
+    {
+      "id": "1435005415451791452",
+      "name": "terror",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1435005415451791452.png?size=128"
+    },
+    {
+      "id": "1437143310933164144",
+      "name": "Romania",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1437143310933164144.png?size=128"
+    },
+    {
+      "id": "1437143360119902290",
+      "name": "llorando",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1437143360119902290.png?size=128"
+    },
+    {
+      "id": "1437143613489545336",
+      "name": "osh",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1437143613489545336.png?size=128"
+    },
+    {
+      "id": "1437143861473448107",
+      "name": "ptm",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1437143861473448107.png?size=128"
+    },
+    {
+      "id": "1437146001738563736",
+      "name": "ljura",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1437146001738563736.png?size=128"
+    },
+    {
+      "id": "1469208908127277153",
+      "name": "malditoz",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1469208908127277153.png?size=128"
+    },
+    {
+      "id": "1479164903804895232",
+      "name": "emoji_70",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1479164903804895232.png?size=128"
+    },
+    {
+      "id": "1483333187902902422",
+      "name": "moon_star_icon_178215",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1483333187902902422.png?size=128"
+    },
+    {
+      "id": "1483333652703084767",
+      "name": "Gaara_tatouage_amoursvg",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1483333652703084767.png?size=128"
+    },
+    {
+      "id": "1483334283606229113",
+      "name": "cosmicswirlofastunninggalaxyinde",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1483334283606229113.png?size=128"
+    },
+    {
+      "id": "1483334729695629444",
+      "name": "pngtreegoldenlaurelwreathvectori",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1483334729695629444.png?size=128"
+    },
+    {
+      "id": "1483335902574022758",
+      "name": "26224017",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1483335902574022758.png?size=128"
+    },
+    {
+      "id": "1504742261978693652",
+      "name": "Mechupa",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1504742261978693652.png?size=128"
+    },
+    {
+      "id": "1508536623669972992",
+      "name": "pngaaacom332858",
+      "animated": false,
+      "url": "https://cdn.discordapp.com/emojis/1508536623669972992.png?size=128"
+    }
+  ],
+  "stickers": [
+    {
+      "id": "1547743850108559451",
+      "name": "FELIZ",
+      "description": "",
+      "tags": "😀",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547743850108559451.png?size=320"
+    },
+    {
+      "id": "1547743992106717305",
+      "name": "QUE",
+      "description": "",
+      "tags": "😐",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547743992106717305.png?size=320"
+    },
+    {
+      "id": "1547744232981135440",
+      "name": "Aja",
+      "description": "",
+      "tags": "😐",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547744232981135440.png?size=320"
+    },
+    {
+      "id": "1547744532311973908",
+      "name": "Ehh..",
+      "description": "",
+      "tags": "😯",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547744532311973908.png?size=320"
+    },
+    {
+      "id": "1547744638675320832",
+      "name": "JEJE",
+      "description": "",
+      "tags": "😅",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547744638675320832.png?size=320"
+    },
+    {
+      "id": "1547745661582049290",
+      "name": "Tengo",
+      "description": "",
+      "tags": "🥲",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547745661582049290.png?size=320"
+    },
+    {
+      "id": "1547745962603315281",
+      "name": "GRITO",
+      "description": "",
+      "tags": "😩",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547745962603315281.png?size=320"
+    },
+    {
+      "id": "1547746056270516234",
+      "name": "TRISTE",
+      "description": "",
+      "tags": "😔",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547746056270516234.png?size=320"
+    },
+    {
+      "id": "1547746173081755709",
+      "name": "...",
+      "description": "",
+      "tags": "😶",
+      "formatType": 1,
+      "url": "https://media.discordapp.net/stickers/1547746173081755709.png?size=320"
+    }
+  ],
+  "soundboard": [],
+  "messages": [
+    {
+      "channelId": "1406795048133333065",
+      "channelName": "⤹┊𝒓𝒆𝒄𝒖𝒆𝒓𝒅𝒊𝒕𝒐𝒔-𝒆𝒍-𝒃𝒂𝒏𝒒𝒖𝒊𝒕𝒐",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-11-10T04:17:24.080000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1569566622727798926/1E94DFDF-1B4A-4B4E-80E3-EC4CE3DFCDEE-1.jpg?ex=6af68f53&is=6af53dd3&hm=e95672a3f176b660ead3e2e8b25dad9cbf59c64211742240e525cf7658269651&",
+              "filename": "1E94DFDF-1B4A-4B4E-80E3-EC4CE3DFCDEE-1.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-11-09T04:58:57.160000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1569214691417530388/Screenshot_20261108_235849_Discord.jpg?ex=6af69911&is=6af54791&hm=81b944e9d4e5b0bbea0fc785483cb4c1fddec96ff618d09fd05eac63d2298112&",
+              "filename": "Screenshot_20261108_235849_Discord.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-20T02:04:54.661000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1551051498321092628/Screenshot_20260919_171023_Roblox.jpg?ex=6af67046&is=6af51ec6&hm=81584f09382ad9f929e482b319dbebca9c6be7af9cfe418d72d5067cdbda237d&",
+              "filename": "Screenshot_20260919_171023_Roblox.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-19T21:26:16.761000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1550981378445938829/Screenshot_20260919_161336_Roblox.jpg?ex=6af6d7b8&is=6af58638&hm=73808ada5fef3aef0c482e3175f4ac73c77ce5e9c8229187066d6071dd698285&",
+              "filename": "Screenshot_20260919_161336_Roblox.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-19T21:26:13.531000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1550981365267300422/Screenshot_20260919_161054_Roblox.jpg?ex=6af6d7b5&is=6af58635&hm=fb79657f56f8ed1d3aeb65c5950a828e3f9a22d3e0c94f9bbba1ce5ce3284607&",
+              "filename": "Screenshot_20260919_161054_Roblox.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-19T21:26:08.219000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1550981343217975307/Screenshot_20260919_161135_Discord.jpg?ex=6af6d7b0&is=6af58630&hm=2c1477cdde95bdf432d427e59be9a6e38243d4bd0290443dc13418b6c6e63335&",
+              "filename": "Screenshot_20260919_161135_Discord.jpg"
+            }
+          ]
+        },
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "",
+          "timestamp": "2026-09-14T04:47:08.841000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1548918000307019856/image.png?ex=6af6964c&is=6af544cc&hm=f89926e0f74267c2a17d93e8f6dcd74a39c6ebdc58abbd5c6917898a21ce4954&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-14T04:37:41.350000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1548915619720728627/Screenshot_20260913_233730_Discord.jpg?ex=6af69415&is=6af54295&hm=3a0e16a853925bc269bfc6046b8a11e239b42d433864b6815233ed80bc55d571&",
+              "filename": "Screenshot_20260913_233730_Discord.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-14T03:59:44.033000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1548906068086886460/Screenshot_20260913_225932_Discord.jpg?ex=6af68b2f&is=6af539af&hm=65b044d99682e705d00e3ffaac3764f18831228527133d9e2ec8d48b6b647ec9&",
+              "filename": "Screenshot_20260913_225932_Discord.jpg"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "",
+          "timestamp": "2026-09-14T01:23:44.434000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1406795048133333065/1548866811276165150/image.png?ex=6af666a0&is=6af51520&hm=7ce4747db782b062b906d61ff3443e9fa5df96d013d9cf94b9e77b12e03dabbe&",
+              "filename": "image.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1405538751786127471",
+      "channelName": "⤹┊𝘢𝘯𝘶𝘯𝘤𝘪𝘰𝘴",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "EP. 05 — BOLA LOCA DE 8 🎱\n\nEl próximo juego será [JUJUTSU] Bola loca de 8 (Roblox).\n\n🔴 Equipo Rojo · 🟣 Equipo Morado · 🔵 Equipo Azul\n\n- 2 participantes por equipo.\n- Cada equipo deberá elegir a sus dos representantes.\n- Los tres equipos competirán por conseguir el mejor resultado.\n- son 3 rondas.\n\nPUNTUACIÓN\n\n🥇 Primer lugar: 20 puntos.\n🥈 Segundo lugar: 10 puntos.\n🥉 Tercer lugar: 5 puntos.\n\nHORARIOS — JUEVES\n🇦🇷 Argentina: 9:00 p. m.\n🇵🇪 Perú: 7:00 p. m.\n🇨🇴 Colombia: 7:00 p. m.\n🇻🇪 Venezuela: 8:00 p. m.\n🇨🇱 Chile: 9:00 p. m.",
+          "timestamp": "2026-11-12T03:20:55.376000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ",
+          "timestamp": "2026-11-12T02:59:24.672000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "𖤐 TABLA GENERAL DE PUNTOS EN TOTAL\n\n🔴 Equipo Rojo — 70 puntos\n\n🔵 Equipo Azul — 40 puntos\n\n🟣 Equipo Morado — 25 puntos\n\n━━━━━━━━━━━━━━",
+          "timestamp": "2026-11-12T02:57:23.720000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "@everyone",
+          "timestamp": "2026-11-12T02:55:54.616000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "RESULTADOS — JUEGO DE PINTAR 🎨\n\n🥇 🔴 Primer lugar: Rojo\n🥈 🔵 Segundo lugar: Azul\n🥉 🟣 Tercer lugar: Morado",
+          "timestamp": "2026-11-12T01:13:39.721000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "IMPORTANTE —\nLos Robux se repartirán únicamente entre quienes hayan participado en la competencia. Quienes nunca jugaron no podrán reclamar premios; su parte se distribuirá entre los participantes activos.",
+          "timestamp": "2026-11-11T20:05:40.068000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "@everyone",
+          "timestamp": "2026-11-11T20:02:29.233000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "𖤐 HORARIOS DE HOY 11\n\n🇦🇷 Argentina: 9:00 p. m.\n🇵🇪 Perú: 7:00 p. m.\n🇨🇱 Chile: 9:00 p. m.\n🇨🇴 Colombia: 7:00 p. m.",
+          "timestamp": "2026-11-11T17:56:25.352000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "-EP:4 SEGUNDO JUEGO DE HOY — DIBUJA EL LOGO DE MEMORY 🎨\n\nDespués del partido de fútbol tendremos una segunda prueba: Dibuja el logo de Memory (Roblox).\n\n🔴 Rojo · 🟣 Morado · 🔵 Azul\n\nDINÁMICA\n\n- 1 participante por equipo.\n- Cada representante deberá dibujar los logotipos que aparezcan en el juego.\n- Se evaluará quién logra reconocerlos y dibujarlos mejor.\n\nPUNTUACIÓN\n\n🥇 Primer lugar: 20 puntos.\n🥈 Segundo lugar: 10 puntos.\n🥉 Tercer lugar: 5 puntos.\n\n@everyone",
+          "timestamp": "2026-11-11T17:53:05.847000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "𖤐 TABLA GENERAL DE PUNTOS EN TOTAL\n\n🔴 Equipo Rojo — 50puntos\n\n🔵 Equipo Azul — 30 puntos\n\n🟣 Equipo Morado — 20 puntos\n\n━━━━━━━━━━━━━━",
+          "timestamp": "2026-11-11T02:07:55.634000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961423560905",
+      "channelName": "⤹┊𝘸𝘦𝘭𝘤𝘰𝘮𝘦",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-10T04:46:01.362000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569573825614716938/welcome.png?ex=6af69609&is=6af54489&hm=b43b3cabcb89568774a8abd39b912e41397fa751227eec4eba22072a5d02fa55&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T21:13:39.337000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569459983764946984/welcome.png?ex=6af6d4c3&is=6af58343&hm=5ac99f05a7843d99d82e359f6fa9b1f3bc53d361a9ca36876d6219015b1478ac&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T21:00:38.762000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569456709804622074/welcome.png?ex=6af6d1b6&is=6af58036&hm=1125f2bbe83f014fa7a3eb32b82493175882327e2ea7138608e4136df0c98c8d&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T09:58:50.771000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569290162402500618/welcome.png?ex=6af6df5a&is=6af58dda&hm=52aa77a0b44ee3868a782d88d756203984633335c02c6ae56aac2b1d4d24ec5f&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T05:14:11.556000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569218526928048158/welcome.png?ex=6af69ca3&is=6af54b23&hm=b14b82b847d24b6505e2c68b87261cfd24bb44cf75ee4cddd622bdc6a4f42fe0&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T04:47:00.285000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569211684856401971/welcome.png?ex=6af69644&is=6af544c4&hm=3e1a3f066b9a573f8c39ecff87138aa3ed8bdcf35ee1876a3cec056a4137f75d&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T04:16:26.987000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569203995451596830/welcome.png?ex=6af68f1a&is=6af53d9a&hm=1865ca449a1707327d06dcfd96a71b18214bfe5243c13542d3b4320c827bca94&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T04:01:05.937000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569200132048818196/welcome.png?ex=6af68b81&is=6af53a01&hm=6924d03a01ef34e7d5a4b31e3161e96fac589ca9ecd53822055511ee7769db12&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-09T03:51:02.579000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1569197601998381167/welcome.png?ex=6af68926&is=6af537a6&hm=ec3a49a49e69a03ad1bec7bbe8d92c0045b4693415d1b0cbbc023848a3fe8730&",
+              "filename": "welcome.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Bienvenid@ a esta comunidad crack , espero que la pases bien",
+          "timestamp": "2026-11-04T00:20:20.639000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560905/1567332638195322950/welcome.png?ex=6af657c4&is=6af50644&hm=ea76da13118b2ffb21266d8b15bfe32556f9806405a3b5d9417a7dee047fdf20&",
+              "filename": "welcome.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1493012753252880477",
+      "channelName": "⤹┊auto-roles",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "# Roles .・。.・゜✭・.・✫・゜・。.\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n<@&1493134391923179601>: 🌿 \n<@&1493134395501056062> : 🇫 \n<@&1493134392510644286> : 🇷 \n<@&1493134396386181173> : ❓ \n<@&1493134385531060283> : 🔫 \n<@&1493134393622003752> : 🚗 \n<@&1493134394330841258> : 👮‍♂️ \n<@&1493134386621710396> : 🕵️‍♂️ \n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━",
+          "timestamp": "2026-04-13T06:49:35.287000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Zira",
+          "displayName": "Zira",
+          "content": "",
+          "timestamp": "2026-04-13T06:30:26.664000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961423560906",
+      "channelName": "⤹┊𝘳𝘶𝘭𝘦𝘴",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "‼️ REGLAS DE EL BANQUITO ‼️\n\n1. CONFIANZA Y LÍMITES.\nSomos una comunidad con bastante confianza. Se permiten las bromas pesadas, lisuras e insultos de broma, siempre que exista confianza entre las personas. Si eres nuevo, primero conoce a los demás y agarra confianza antes de llevarte así. No confundas confianza con permiso para faltar el respeto. Si alguien te dice que pares, paras.\n\n2. NADA DE PORNO \nProhibido compartir contenido sexual\n\n3. NO PUBLICIDAD \nNo promociones otros servidores o proyectos sin autorización del staff.\n\n4. CUIDA LA PRIVACIDAD.\nNada de doxear o filtraciones de información personal, estafas o enlaces sospechosos.\n\n5. NADA DE AMENAZAS NI ACOSO.\nLas bromas no justifican el acoso, las amenazas ni los ataques personales.\n\n6. RESPETA LOS CANALES.\nCada canal tiene su función. Intenta mantener el orden y hablar donde corresponde.\n\n7. RESPETA AL STAFF.\nSi tienes algún problema con una decisión, háblalo por privado. No busques generar discusiones innecesarias.\n\n8. NO EVADAS SANCIONES.\nNo utilices otras cuentas para saltarte un castigo o expulsión.",
+          "timestamp": "2026-11-11T23:11:20.946000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "hola chicos paso a recalcarles unas cuantas reglas",
+          "timestamp": "2026-09-18T23:33:52.242000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961423560909",
+      "channelName": "⤹┊𝘨𝘰𝘰𝘥𝘣𝘺𝘦",
+      "parentName": "╰┈➤ importante",
+      "messages": [
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-11-11T19:42:46.883000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1570161890057785495/goodbye.png?ex=6af6bf76&is=6af56df6&hm=2bab217ba02ef96681670cb5e8adf6ecbe3823d61b76709404a6b368f53fa1c9&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-11-11T04:27:31.916000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1569931560168325120/goodbye.png?ex=6af691b3&is=6af54033&hm=cb51cb6c45dc66d0336dc0b647733b52b79592a1105b5568f0014e65f1a1091f&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-11-11T03:30:01.065000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1569917086241657044/goodbye.png?ex=6af68439&is=6af532b9&hm=6f5fc5d8842055d1e74fc26d2bfd752b9dd05ea1920cc6f19487a9a0028777b6&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-11-10T21:58:53.049000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1569833753667182713/goodbye.png?ex=6af6df5c&is=6af58ddc&hm=c235a651c95e94b2262b6265ddd97373f433962df6eb34486998b5a116b5f521&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-11-10T00:07:37.550000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1569503764627464252/goodbye.png?ex=6af654c9&is=6af50349&hm=e5238f87c868cebadd1d19fd2b2adf22355e77017cbfb465197ebf27c7d0024a&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-10-19T18:11:03.628000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1561803887051145296/goodbye.png?ex=6af6a9f7&is=6af55877&hm=3efd149f61722a4b3c5f5dc428f4103df4a5cbfa41267eff04c5931a97f33473&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-10-12T22:54:15.170000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1559338439629996165/goodbye.png?ex=6af64397&is=6af4f217&hm=8c40d7aca499840373012256fca847d94d119c02e4f651ffa93a2563710b4b68&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "juanceto01 vos sabes que vas a ser el primer baneado?, aaahi esta, te cayo primero el ban. Te voy a contar una cosa juanceto, te acabas de ir baneado, basicamente queres que te de la razon?, osea, por cual te fuiste baneado? por ser pelotudo. Entonces, debo decirte que, te fuiste baneado por pelotudo. Lamento muchisimo lo ocasionado lo lo lo que sucedio pero bueno, te fuiste baneado.",
+          "timestamp": "2026-10-12T22:54:14.323000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1559338436069163049/banned.png?ex=6af64396&is=6af4f216&hm=382e5edea344789b6aa1a3f73fa005f2f50aa81a3d5be1273854052db5d89b9e&",
+              "filename": "banned.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-09-23T00:07:16.169000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1552109056871628850/goodbye.png?ex=6af654b3&is=6af50333&hm=f3ac40b87413fa4529ff85ef2b8ce11ac7b7c533b9f66ad4dbcdb19b2f1a9e42&",
+              "filename": "goodbye.png"
+            }
+          ]
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "Chau crack ojala vuelvas pronto",
+          "timestamp": "2026-09-19T16:52:42.343000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560909/1550912532691030077/goodbye.png?ex=6af6979a&is=6af5461a&hm=3f8a46f4a8ce1f1d8e58a500b0763fa710d567912570c7e7217477a8f0cf2e4a&",
+              "filename": "goodbye.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1560469729330597928",
+      "channelName": "mandar-verificación✨",
+      "parentName": "Verificación ✅",
+      "messages": [
+        {
+          "author": "mlo74478",
+          "displayName": "mlo74478",
+          "content": "LISTOP",
+          "timestamp": "2026-10-20T23:30:22.976000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1562246634916675784/image.png?ex=6af64c0e&is=6af4fa8e&hm=078e720e23a54e9731deebbc1985f14a79b7e19aeef7f6d58bc1cf7c6f2976cf&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "hokasoy",
+          "displayName": "🙈",
+          "content": "Ahora me pongo en Roblox",
+          "timestamp": "2026-10-18T16:01:34.769000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "hokasoy",
+          "displayName": "🙈",
+          "content": "",
+          "timestamp": "2026-10-18T16:01:28.847000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1561408889474256946/5DF9DC2F-AEF9-4B3C-8530-F5F1B2C66424.jpg?ex=6af68b98&is=6af53a18&hm=81252b9966ea95c086c4c72232a188ee1f4e9c39c0933448b4716bec45102f89&",
+              "filename": "5DF9DC2F-AEF9-4B3C-8530-F5F1B2C66424.jpg"
+            }
+          ]
+        },
+        {
+          "author": "aeryyynn",
+          "displayName": "𝐚𝐞𝐫𝐲𝐧˚˖𓍢ִ໋❀",
+          "content": "",
+          "timestamp": "2026-10-17T14:03:25.397000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1561016791227039895/image0.jpg?ex=6af66fed&is=6af51e6d&hm=2b12e00c07d6143e6b6d99e77a35c48ba5301ea99eb3c0ec63e32b14e5abf8a4&",
+              "filename": "image0.jpg"
+            }
+          ]
+        },
+        {
+          "author": "123_iara",
+          "displayName": "iara",
+          "content": "",
+          "timestamp": "2026-10-17T03:49:03.974000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1560862182474780883/Captura_de_pantalla_2026-10-17_004854.png?ex=6af688af&is=6af5372f&hm=d4894eeb5a8ac5e530d9cf1e827f0e6b745f59a9d730e32e9e701ab0b22238f8&",
+              "filename": "Captura_de_pantalla_2026-10-17_004854.png"
+            }
+          ]
+        },
+        {
+          "author": "selee08672",
+          "displayName": "selee",
+          "content": "",
+          "timestamp": "2026-10-17T00:24:45.114000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1560810765735301240/Screenshot_20261016-2122572.jpg?ex=6af658cd&is=6af5074d&hm=d43204fdb34e327df97082e60c818f100ad9464c1795d1443d6b475fc568f4f2&",
+              "filename": "Screenshot_20261016-2122572.jpg"
+            }
+          ]
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "",
+          "timestamp": "2026-10-16T23:53:43.461000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1560802957531029616/87541B6E-5F6B-4653-BEA6-8724F278BFBB.jpg?ex=6af65187&is=6af50007&hm=9109f0e07e239cacb69dd77a6163bb108c60e345fa697a466ac870aaf88fcdfb&",
+              "filename": "87541B6E-5F6B-4653-BEA6-8724F278BFBB.jpg"
+            }
+          ]
+        },
+        {
+          "author": "valen.zanuu",
+          "displayName": "Zanuu",
+          "content": "<:wiwii:1435003091287281845>",
+          "timestamp": "2026-10-16T08:51:52.696000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "valen.zanuu",
+          "displayName": "Zanuu",
+          "content": "",
+          "timestamp": "2026-10-16T08:51:44.888000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1560469729330597928/1560575967796265010/Captura_de_pantalla_2026-10-16_055120.png?ex=6af6cfa0&is=6af57e20&hm=f93abddbe98af7270c6a70d72c3ad0cb0ae605d2fb37c650d2aaf12fc819f24e&",
+              "filename": "Captura_de_pantalla_2026-10-16_055120.png"
+            }
+          ]
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "Listo uwu",
+          "timestamp": "2026-10-16T03:56:42.689000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961423560911",
+      "channelName": "💙┊𝘤𝘩𝘢𝘵",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "ES VIEJISIMO ESTO",
+          "timestamp": "2026-11-12T05:05:01.424000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "HAHSHASVGAA",
+          "timestamp": "2026-11-12T05:04:47.701000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "",
+          "timestamp": "2026-11-12T05:04:47.031000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560911/1570303322764615720/0b412f58-5a04-42ba-a551-2480573f3f77.png?ex=6af69a6e&is=6af548ee&hm=fd5cc9dc3bbe34222578f550025c9b9a59f13d4c87f823e7535594cd7c469fc7&",
+              "filename": "0b412f58-5a04-42ba-a551-2480573f3f77.png"
+            }
+          ]
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "AHAHAHAHSVSHSS",
+          "timestamp": "2026-11-12T05:04:20.137000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Amormira",
+          "timestamp": "2026-11-12T05:04:17.331000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "<@1103039960573018245>",
+          "timestamp": "2026-11-12T05:04:15.693000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "<@1103039960573018245>",
+          "timestamp": "2026-11-12T05:04:11.441000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "lijuce",
+          "displayName": "𝘓𝘪𝘫𝘶",
+          "content": "recien gane una",
+          "timestamp": "2026-11-12T04:49:46.698000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "bibirdz",
+          "displayName": "Bibi ♡",
+          "content": "vooy",
+          "timestamp": "2026-11-12T04:49:34.136000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "bibirdz",
+          "displayName": "Bibi ♡",
+          "content": "aa",
+          "timestamp": "2026-11-12T04:49:31.481000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961423560912",
+      "channelName": "💙┊gallery",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "usuagency",
+          "displayName": "Agency",
+          "content": "",
+          "timestamp": "2026-11-09T19:12:35.062000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560912/1569429514994458624/image.png?ex=6af6b862&is=6af566e2&hm=68a879fbc838d2f51eb4482e2a80f315f7a05414a9f94666c3bc62acd5c7dcf7&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "usuagency",
+          "displayName": "Agency",
+          "content": "<@711333489445961889>",
+          "timestamp": "2026-11-09T18:43:42.070000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "usuagency",
+          "displayName": "Agency",
+          "content": "",
+          "timestamp": "2026-11-09T18:43:31.732000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560912/1569422202972020777/R.png?ex=6af6b193&is=6af56013&hm=7f9113da3b4f365ed0181a9ee1efaf600b8f818e1d8132fd00505db04dee198b&",
+              "filename": "R.png"
+            }
+          ]
+        },
+        {
+          "author": "aririx31_99045",
+          "displayName": "𝓕𝓻𝓲𝓮𝓷𝓭𝔃𝓸𝓷𝓮",
+          "content": "<:michi:1435002995203899492>",
+          "timestamp": "2026-11-06T23:31:26.193000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "morxcilla",
+          "displayName": "The Token Guy",
+          "content": "",
+          "timestamp": "2026-11-06T22:22:32.806000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961423560912/1568390156925272296/4c5d8e0bb67b87b80a93098417db15e7.png?ex=6af63c28&is=6af4eaa8&hm=ac8652a4d7231368466f802f5a4e1aacbc76438287951af75d3c35186ab13751&",
+              "filename": "4c5d8e0bb67b87b80a93098417db15e7.png"
+            }
+          ]
+        },
+        {
+          "author": "t0wntorron",
+          "displayName": "🜏 Maxter",
+          "content": "https://klipy.com/gifs/neil-neil-cicierega-4",
+          "timestamp": "2026-11-05T07:05:55.348000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "",
+          "timestamp": "2026-11-05T07:03:45.346000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "t0wntorron",
+          "displayName": "🜏 Maxter",
+          "content": "https://klipy.com/gifs/beso-42",
+          "timestamp": "2026-11-05T07:03:28.944000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "https://klipy.com/gifs/thomas-mackie-kissing",
+          "timestamp": "2026-11-05T07:02:32.287000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "t0wntorron",
+          "displayName": "🜏 Maxter",
+          "content": "https://klipy.com/gifs/du-fu-df",
+          "timestamp": "2026-11-05T07:02:14.919000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961557774356",
+      "channelName": "🤍┊clips",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "123_iara",
+          "displayName": "iara",
+          "content": "Obvio \nAlto juego",
+          "timestamp": "2026-11-09T13:49:46.732000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "Deah",
+          "timestamp": "2026-11-09T13:18:00.322000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "Q cool",
+          "timestamp": "2026-11-09T13:17:58.711000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "Posta",
+          "timestamp": "2026-11-09T13:17:46.503000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "El papá va a estar abajo de mi casa",
+          "timestamp": "2026-11-09T13:17:37.111000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "Holaa",
+          "timestamp": "2026-11-09T13:17:29.318000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "gala4101",
+          "displayName": "⋆ ᴳᵃˡᵃ ⋆",
+          "content": "Amigo",
+          "timestamp": "2026-11-09T13:17:24.994000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "valen.zanuu",
+          "displayName": "Zanuu",
+          "content": "Aguante tsb",
+          "timestamp": "2026-11-09T08:24:24.617000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "usuagency",
+          "displayName": "Agency",
+          "content": "",
+          "timestamp": "2026-11-09T05:55:16.609000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961557774356/1569228865899864074/image.png?ex=6af6a644&is=6af554c4&hm=31cc624d5ef1ce6e648cb87c38f4db66d927b3f1e9efea6a12905f830959234e&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "usuagency",
+          "displayName": "Agency",
+          "content": "",
+          "timestamp": "2026-11-09T05:55:04.711000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961557774356/1569228816172191854/image.png?ex=6af6a638&is=6af554b8&hm=0e4227bd0ed042a8117258528847687d573823795f869a68104186576d41b2ee&",
+              "filename": "image.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1416193560520298657",
+      "channelName": "☀️┊sugerencias",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "daviioh",
+          "displayName": "Daviioh--",
+          "content": "https://klipy.com/gifs/skeleton-running-6",
+          "timestamp": "2026-11-09T02:05:11.638000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "valesgs",
+          "displayName": "Vale",
+          "content": "",
+          "timestamp": "2026-11-09T02:04:56.661000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1416193560520298657/1569170900945739877/image0.jpg?ex=6af67048&is=6af51ec8&hm=1b8587960e2c34a67773faaf19d65599b66ab3bff03193402ceffa98107f67ad&",
+              "filename": "image0.jpg"
+            }
+          ]
+        },
+        {
+          "author": "morxcilla",
+          "displayName": "The Token Guy",
+          "content": "tiene razon, es peak",
+          "timestamp": "2026-11-03T02:11:52.626000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "samnomas06",
+          "displayName": "𝚂𝚊𝚖𖤐",
+          "content": "No es un juego con tanta habilidad, muy rápido con poco tiempo y lo hacemos 2vs2 o 3vs3 como máximo o mas",
+          "timestamp": "2026-11-03T02:11:35.833000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "samnomas06",
+          "displayName": "𝚂𝚊𝚖𖤐",
+          "content": "",
+          "timestamp": "2026-11-03T02:08:26.993000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1416193560520298657/1566997455399293058/1793671654968.jpg?ex=6af6711a&is=6af51f9a&hm=6d68345212d61e51856c1220044ec242359beb1f3a8c3c08a2a2425f0a8f5c27&",
+              "filename": "1793671654968.jpg"
+            }
+          ]
+        },
+        {
+          "author": "morxcilla",
+          "displayName": "The Token Guy",
+          "content": "Maquina, no es mala tampoco dividir a los equipos por servidor poniendo a cada lider a transmitir en \"Together\"",
+          "timestamp": "2026-11-03T01:51:46.573000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1416193560520298657/1566993259966763068/image.png?ex=6af66d32&is=6af51bb2&hm=c940094dc6773eba3ddd3a7e82ed413b04bc21d256737634a5bca73628d83ef5&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "morxcilla",
+          "displayName": "The Token Guy",
+          "content": "||<@711333489445961889> || Maquina, si te interesa agregar el \"Speed draw\" como juego para el evento que estas haciendo, los dibujos son anonimos y los ganadores pueden ser por votos de mayoria",
+          "timestamp": "2026-11-03T01:49:05.708000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1416193560520298657/1566992585061437642/image.png?ex=6af66c91&is=6af51b11&hm=7fff85b0173c360d393fb0a3f96cdba4cd581fdd704805f8a1e779bbdaeb693e&",
+              "filename": "image.png"
+            }
+          ]
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "Creo que t hackearon",
+          "timestamp": "2026-10-28T00:32:45.243000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "5222260593",
+          "displayName": "ᥫ᭡ Agussssp",
+          "content": "entren al link porfis",
+          "timestamp": "2026-10-08T21:01:44.139000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "5222260593",
+          "displayName": "ᥫ᭡ Agussssp",
+          "content": "",
+          "timestamp": "2026-10-08T21:01:37.274000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1416193560520298657/1557860543384133722/Captura_de_pantalla_2026-10-08_175848.png?ex=6af6d1f1&is=6af58071&hm=f19a1ea2d564c4fcdf39f88963032b7d85f7c2f888a7566787fb77a61de988d5&",
+              "filename": "Captura_de_pantalla_2026-10-08_175848.png"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1445579619737669705",
+      "channelName": "💙┊spam",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "Nekotina",
+          "displayName": "Nekotina",
+          "content": "",
+          "timestamp": "2026-06-14T19:44:01.199000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Nekotina",
+          "displayName": "Nekotina",
+          "content": "",
+          "timestamp": "2026-06-13T16:03:03.429000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "",
+          "timestamp": "2026-06-13T16:02:21.312000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "",
+          "timestamp": "2026-06-13T16:02:16.405000+00:00",
+          "attachments": []
+        },
+        {
+          "author": ".mateoteamo.",
+          "displayName": "Beluu",
+          "content": "Koya hug <@1328194294342877235>",
+          "timestamp": "2026-06-13T16:02:15.801000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "foolinnlove",
+          "displayName": "lanu",
+          "content": "Yo másss hermosa",
+          "timestamp": "2026-06-13T16:02:14.886000+00:00",
+          "attachments": []
+        },
+        {
+          "author": ".mateoteamo.",
+          "displayName": "Beluu",
+          "content": "Teamo",
+          "timestamp": "2026-06-13T16:02:03.773000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "",
+          "timestamp": "2026-06-13T16:01:51.888000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Nekotina",
+          "displayName": "Nekotina",
+          "content": "",
+          "timestamp": "2026-06-13T16:01:46.729000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "Koya",
+          "displayName": "Koya",
+          "content": "",
+          "timestamp": "2026-06-13T16:01:40.815000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1470163649657049362",
+      "channelName": "🍰┊sus-cumplaños",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "22 de enero",
+          "timestamp": "2026-11-03T07:11:04.005000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "UEUEUEWUWUWJWJ",
+          "timestamp": "2026-10-21T03:36:26.008000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "9 d octubre",
+          "timestamp": "2026-10-21T03:36:23.733000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "Pito",
+          "timestamp": "2026-10-21T03:36:18.936000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "mali_mendezz_",
+          "displayName": "NoSoyMali",
+          "content": "actualizando mi cumpleaños <:ajaa:1435001021188542558>",
+          "timestamp": "2026-10-16T04:08:44.429000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "t0wntorron",
+          "displayName": "🜏 Maxter",
+          "content": "23 de noviembre (Benson)",
+          "timestamp": "2026-10-15T22:07:18.307000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "5222260593",
+          "displayName": "ᥫ᭡ Agussssp",
+          "content": "8 DE MARZO EL MIO",
+          "timestamp": "2026-09-24T19:52:23.439000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "<@1489820410781630585> 31 DE MARZO",
+          "timestamp": "2026-07-06T08:32:16.836000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "millos177",
+          "displayName": "Dark",
+          "content": "6 de julio (hoy)",
+          "timestamp": "2026-07-06T07:32:59.796000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "nosepo.k",
+          "displayName": "nosepo.k",
+          "content": "de 1998",
+          "timestamp": "2026-06-30T22:44:28.812000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1405292961557774359",
+      "channelName": "❀┊𝘓𝘢-𝘷𝘪𝘥𝘢-𝘦𝘴-𝘶𝘯𝘢",
+      "parentName": "╰┈➤Entretenimiento",
+      "messages": [
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "",
+          "timestamp": "2026-09-21T05:05:43.823000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961557774359/1551459392392798279/Screenshot_20260921-020525.png?ex=6af69aa7&is=6af54927&hm=392b6fb41e5a3fe885352bbda803dd3d3202c2da8c8449bbf08dd9bbd9138844&",
+              "filename": "Screenshot_20260921-020525.png"
+            }
+          ]
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Quieren leer mi simposio mejor",
+          "timestamp": "2026-09-21T05:04:37.990000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "<:ajaa:1435001021188542558>",
+          "timestamp": "2026-09-21T05:04:20.865000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Por qué la humanidad sigue dando el mismo ciclo? Cuando el querer a alguien es saber que necesita ser escuchado a veces. No siempre esa persona tiende a ser fuerte y aunque lo aparente es feik",
+          "timestamp": "2026-09-21T05:04:08.937000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "tendemos a estar solos cuando  el sentimiento de tristeza la lleva, es cuando mas uno se lastima porque se da cuenta de la poca importancia que le da la gente que tiene en sus propios ojos el dolor de aquella persona. Hasta la persona mas cercana suele no tomarle la importancia que deberia, pero cuando lo notan suele ser demasiado tarde para darle la ayuda",
+          "timestamp": "2026-09-21T05:02:42.984000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Ahi si les tiro",
+          "timestamp": "2026-09-19T23:49:47.229000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Sorras",
+          "timestamp": "2026-09-19T23:49:44.694000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Deberianhacerunodereflexion",
+          "timestamp": "2026-09-19T23:49:43.222000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "me consume el mismo dolor al cual intento ignorar con ruido, haciendo el ridículo o simplemente buscando gente para reir con ellos, porque se que en el silencio, el cual temo, me consumirá mas rápido si estoy en el",
+          "timestamp": "2026-09-17T04:42:57.782000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "nosepo.k",
+          "displayName": "nosepo.k",
+          "content": "",
+          "timestamp": "2026-07-31T22:22:52.913000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1405292961557774359/1532876230536466712/37e56308f7d33acedf0ae366f3229053.jpg?ex=6af63c3c&is=6af4eabc&hm=b40ab55180b84e3c5c38955f88dab2434b6b638fd3963285b1f419b7299ca43d&",
+              "filename": "37e56308f7d33acedf0ae366f3229053.jpg"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "channelId": "1553177352635416608",
+      "channelName": "✨┊-𝘈𝘤𝘵𝘪𝘷𝘪𝘥𝘢𝘥𝘦𝘴",
+      "parentName": "╰┈➤Entretenimiento",
+      "messages": [
+        {
+          "author": "morxcilla",
+          "displayName": "The Token Guy",
+          "content": "no",
+          "timestamp": "2026-11-09T20:23:25.324000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "urielsjv",
+          "displayName": "Santitos",
+          "content": "",
+          "timestamp": "2026-11-05T16:25:24.587000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1553177352635416608/1567937892766978098/IMG_20261105_132502939.jpg?ex=6af69134&is=6af53fb4&hm=3d6afba21bd0d1df4bf741d4ce1edc3a2dab98b2dd769e5346a39c0a35bb3bbb&",
+              "filename": "IMG_20261105_132502939.jpg"
+            }
+          ]
+        },
+        {
+          "author": "peneman.null",
+          "displayName": "PeneMan",
+          "content": "Se eliminó un mensaje de una cuenta suspendida.",
+          "timestamp": "2026-09-26T19:44:04.364000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "peneman.null",
+          "displayName": "PeneMan",
+          "content": "Se eliminó un mensaje de una cuenta suspendida.",
+          "timestamp": "2026-09-26T19:29:17.750000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "PARA SABER SI LO PUEDO SUBIR",
+          "timestamp": "2026-09-26T19:05:52.803000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "@everyone YA TODOS HICIERON SU HAMNSTER??",
+          "timestamp": "2026-09-26T19:05:48.751000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "",
+          "timestamp": "2026-09-26T01:03:33.783000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1553177352635416608/1553210386885648394/1_sin_titulo_20260925220045.png?ex=6af661e5&is=6af51065&hm=233db2aed74ad1b7e246db068841ca253db182c987895913979d798485dd2a05&",
+              "filename": "1_sin_titulo_20260925220045.png"
+            }
+          ]
+        },
+        {
+          "author": "dismembered_ghost",
+          "displayName": "𝒫𝓎𝒶",
+          "content": "Listo",
+          "timestamp": "2026-09-26T01:03:14.700000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "123_iara",
+          "displayName": "iara",
+          "content": "",
+          "timestamp": "2026-09-26T00:19:30.175000+00:00",
+          "attachments": [
+            {
+              "url": "https://cdn.discordapp.com/attachments/1553177352635416608/1553199299293220875/IMG_20260925_211900.png?ex=6af65791&is=6af50611&hm=f93f0243604e6aceab8cc285b3d3e47670ad5614b68567135da2935637bc8c40&",
+              "filename": "IMG_20260925_211900.png"
+            }
+          ]
+        },
+        {
+          "author": "inecava_11335",
+          "displayName": "𝓘𝓷𝓮",
+          "content": "Otaku",
+          "timestamp": "2026-09-25T23:59:44.497000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1483358279601225739",
+      "channelName": "comandos",
+      "parentName": "Economia 💸",
+      "messages": [
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "@everyone ACA ESTAN LOS COMANDOS",
+          "timestamp": "2026-03-17T23:14:57.729000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "yosoyshadowww",
+          "displayName": "☪ Shadow",
+          "content": "# **Los comandos para usar este BOT son los siguientes:**\n\n# **/work** (Para trabajar, Tendras una paga) \n\n# **/Crime** (Podras cometer crimenes con probabilidades de conseguir mas dinero o menos) \n\n# **/Rob** (Le podras robar dinero a cualquier miembro del sv)\n\n# **/deposit** (para depositar tu dinero)\n\n# **!bal** (para ver tu dinero)\n\n# **!bj all** (para jugar en el casino tu propio dinero)\n\n# **!with** (para sacar dinero del banco)\n\n# /item info ( Para comprar o informarte sobre el precio de los roles) \n\n# /item buy (Para comprar el rol)\n\n#  /item store (para ver la tienda)\n\n# Tambien escribiendo en los chats consigues Dinero q tendras q depositar en el bank",
+          "timestamp": "2026-03-17T07:06:53.238000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1483338311840960553",
+      "channelName": "💸trabajo",
+      "parentName": "Economia 💸",
+      "messages": [
+        {
+          "author": "UnbelievaBoat",
+          "displayName": "UnbelievaBoat",
+          "content": "",
+          "timestamp": "2026-11-12T06:41:50.327000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "!bj all",
+          "timestamp": "2026-11-12T06:41:50.074000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "UnbelievaBoat",
+          "displayName": "UnbelievaBoat",
+          "content": "",
+          "timestamp": "2026-11-12T06:41:43.766000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "!bj all",
+          "timestamp": "2026-11-12T06:41:43.500000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "UnbelievaBoat",
+          "displayName": "UnbelievaBoat",
+          "content": "",
+          "timestamp": "2026-11-12T06:41:41.092000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "!bal",
+          "timestamp": "2026-11-12T06:41:40.832000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "UnbelievaBoat",
+          "displayName": "UnbelievaBoat",
+          "content": "",
+          "timestamp": "2026-11-12T06:41:39.885000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "!crime",
+          "timestamp": "2026-11-12T06:41:38.706000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "UnbelievaBoat",
+          "displayName": "UnbelievaBoat",
+          "content": "",
+          "timestamp": "2026-11-12T06:41:36.788000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "!slut",
+          "timestamp": "2026-11-12T06:41:36.548000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1570206805848625204",
+      "channelName": "୨📱୧-𝘙𝘦𝘥𝘦𝘴-𝘚𝘰𝘤𝘪𝘢𝘭𝘦𝘴",
+      "parentName": "╰┈➤Entretenimiento",
+      "messages": [
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "mi tiktok es : solsuuu4",
+          "timestamp": "2026-11-11T23:59:34.074000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "emojidegatito",
+          "displayName": "𝓤𝓷𝓴𝓷𝓸𝔀 ☪.           ???",
+          "content": "hooola",
+          "timestamp": "2026-11-11T23:59:22.869000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "urielsjv",
+          "displayName": "Santitos",
+          "content": "Siganme en tik tok y hagamos racha: santitosujv\n\nY en instagram: santitosvvj",
+          "timestamp": "2026-11-11T22:48:02.441000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "urielsjv",
+          "displayName": "Santitos",
+          "content": "AL TOQUE ROQUEEE",
+          "timestamp": "2026-11-11T22:47:34.057000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "Un espacio para compartir tus redes sociales, conocer las de los demás y apoyarnos siguiéndonos",
+          "timestamp": "2026-11-11T22:42:40.308000+00:00",
+          "attachments": []
+        }
+      ]
+    },
+    {
+      "channelId": "1570218809220927610",
+      "channelName": "🎷-𝘔𝘶́𝘴𝘪𝘤𝘢",
+      "parentName": "╰┈➤General",
+      "messages": [
+        {
+          "author": "samnomas06",
+          "displayName": "𝚂𝚊𝚖𖤐",
+          "content": "freebola - Glup!",
+          "timestamp": "2026-11-11T23:51:03.981000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "no c hagan los chistosos",
+          "timestamp": "2026-11-11T23:42:37.996000+00:00",
+          "attachments": []
+        },
+        {
+          "author": "ssofiec",
+          "displayName": "Mxasi",
+          "content": "pasen musica de la buena",
+          "timestamp": "2026-11-11T23:42:15.155000+00:00",
+          "attachments": []
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "totalRoles": 125,
+    "totalCategories": 10,
+    "totalChannels": 46,
+    "totalEmojis": 77,
+    "totalStickers": 9,
+    "totalSoundboard": 0,
+    "totalMessages": 154
+  }
+}
